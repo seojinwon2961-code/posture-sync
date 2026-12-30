@@ -1,0 +1,38 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Personal measurement records
+posture_records.csv
+
+# Temporary files
+*.log
+Thumbs.db
+.DS_Store
+
+# Generated records and calibration
+history/
+posture_calibration.json
+posture_detail_records.csv
+
+# Generated graphs
+posture_group_comparison.png
+posture_history_graph.png
+
+# Backup source files
+posture_detection_dashboard_backup.py
